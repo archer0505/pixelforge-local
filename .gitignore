@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+outputs/*
+!outputs/.gitkeep
+*.safetensors
+*.ckpt
+*.pt
+*.pth

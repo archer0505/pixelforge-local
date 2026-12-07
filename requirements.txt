@@ -1,0 +1,10 @@
+# Install PyTorch for your CUDA version first: https://pytorch.org
+gradio>=4.0
+diffusers>=0.35
+transformers>=4.44
+accelerate>=0.33
+sentencepiece
+protobuf
+Pillow
+imageio
+imageio-ffmpeg
